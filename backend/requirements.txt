@@ -1,0 +1,6 @@
+Flask
+flask-cors
+onnxruntime
+numpy
+nltk
+gunicorn

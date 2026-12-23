@@ -17,7 +17,7 @@ function App() {
     setResult('');
 
     try {
-      const response = await fetch('http://127.0.0.1:5000/predict', {
+      const response = await fetch('http://ai-misinformation-detector.onrender.com/predict', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
